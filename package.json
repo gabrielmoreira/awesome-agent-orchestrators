@@ -1,0 +1,12 @@
+{
+  "name": "awesome-agent-orchestrators",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=25"
+  },
+  "scripts": {
+    "update-stars": "node scripts/update-stars.ts"
+  }
+}
